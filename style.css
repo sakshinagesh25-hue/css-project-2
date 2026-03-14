@@ -1,0 +1,13 @@
+body{
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    background-color: rgb(69, 151, 201);
+    font-size:x-large;
+}
+ .btn{
+    background-color: rgb(156, 156, 223);
+    margin: 5px; 
+    padding: 10px;
+    
+ }   
